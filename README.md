@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Lor Vengroth 👋</h1>
-  <p><strong>DevOps Student & Full-Stack Web Developer</strong></p>
+  <p><strong>DevOps & Full-Stack Web Student</strong></p>
 </div>
 
 ---
